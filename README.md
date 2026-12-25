@@ -1,4 +1,12 @@
 # webhooktool
-simple discord webhook tool
+simple discord webhook tool (rewritten in Rust)
 ## How To Use
-Install requirements from requirements.txt then run using Python
+Build and run using Cargo:
+```sh
+cargo build --release
+./target/release/webhooktool
+```
+Or run directly:
+```sh
+cargo run --release
+```
